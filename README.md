@@ -27,5 +27,5 @@ Add this to your claude_desktop_config.json:
     "command": "python",
     "args": ["/path/to/app/main.py"]
   }
-}````
+}
 
